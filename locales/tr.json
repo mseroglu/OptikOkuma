@@ -1,0 +1,11 @@
+{
+  "cameraPermission": "Bu uygulama optik form okumak için kameraya erişim gerektirir.",
+  "cameraPermissionDenied": "Kamera izni reddedildi. Lütfen ayarlardan izin verin.",
+  "cameraPermissionRequired": "Kamera izni gerekli",
+  "cameraPermissionAlreadyGranted": "OptikOkuma'nın da kamerayı kullanmasına izin verilsin mi?",
+  "cameraPermissionExplanation": "Başka bir Expo uygulamasına zaten kamera izni verdiniz. OptikOkuma'nın da kamerayı kullanmasına izin vermek ister misiniz?",
+  "allow": "İzin Ver",
+  "deny": "Reddet",
+  "ok": "Tamam",
+  "cancel": "İptal"
+}

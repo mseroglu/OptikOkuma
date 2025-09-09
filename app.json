@@ -7,6 +7,9 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "locales": {
+      "tr": "./locales/tr.json"
+    },
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -16,11 +19,27 @@
       "supportsTablet": true
     },
     "android": {
+      "permissions": ["CAMERA"],
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Bu uygulama optik form okumak için kameraya erişim gerektirir.",
+          "microphonePermission": false
+        }
+      ],
+      ["expo-sqlite"]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "optikokuma-app"
+      }
     },
     "web": {
       "favicon": "./assets/favicon.png"
